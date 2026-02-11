@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenHarvest | Premium Organic Vegetables</title>
+    <meta
+      name="description"
+      content="GreenHarvest delivers farm-fresh, organic vegetables directly from local farmers to your home. Sustainability and purity in every bite."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">GreenHarvest<span class="dot">.</span></a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#promise">Our Promise</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#seasonal">Seasonal</a></li>
+          <li><a href="#about">Story</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#newsletter" class="btn-text">Sign In</a>
+          <a href="#" class="cart-icon"
+            ><i class="fa-solid fa-basket-shopping"></i
+            ><span class="cart-count">0</span></a
+          >
+        </div>
+        <div class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <header id="hero" class="hero-scrub">
+      <div class="hero-sticky">
+        <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay">
+          <div class="hero-overlay-inner">
+            <div class="hero-kicker fade-in-up">
+              Premium Organic • Farm-Fresh Daily
+            </div>
+            <h1 class="fade-in-up">Fresh From Farm <br />to Your Table</h1>
+            <p class="fade-in-up delay-1">
+              Organic vegetables delivered with purity, care, and
+              sustainability.
+            </p>
+            <div class="hero-buttons fade-in-up delay-2">
+              <a href="#products" class="btn btn-primary">Shop Now</a>
+              <a href="#seasonal" class="btn btn-secondary"
+                >View Seasonal Picks</a
+              >
+            </div>
+            <div class="hero-scroll-hint" aria-hidden="true">
+              <span>Scroll</span>
+              <span class="hero-scroll-dot"></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-progress" aria-hidden="true">
+          <div id="heroProgressBar" class="hero-progress-bar"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Our Promise -->
+    <section id="promise" class="section promise">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Our Promise</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="promise-grid">
+          <div class="promise-card">
+            <div class="icon-box float-anim">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <h3>100% Organic</h3>
+            <p>
+              Certified organic produce grown without synthetic pesticides or
+              fertilizers.
+            </p>
+          </div>
+          <div class="promise-card">
+            <div class="icon-box float-anim" style="animation-delay: 1s">
+              <i class="fa-solid fa-handshake-simple"></i>
+            </div>
+            <h3>Direct from Farmers</h3>
+            <p>
+              We source directly from local farmers, ensuring fair trade and
+              freshness.
+            </p>
+          </div>
+          <div class="promise-card">
+            <div class="icon-box float-anim" style="animation-delay: 2s">
+              <i class="fa-solid fa-flask-vial"></i>
+            </div>
+            <h3>No Chemicals</h3>
+            <p>
+              Zero chemical residues. Just pure, natural goodness in every bite.
+            </p>
+          </div>
+          <div class="promise-card">
+            <div class="icon-box float-anim" style="animation-delay: 3s">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>Same-Day Delivery</h3>
+            <p>
+              Harvested in the morning, delivered to your doorstep by evening.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Vegetables -->
+    <section id="products" class="section products">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Vegetables</h2>
+          <a href="#" class="view-all"
+            >View All <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+        <div class="product-grid">
+          <!-- Product items with placeholders -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="frames/frame_0002_0.25s.png" alt="Organic Tomatoes" />
+            </div>
+            <div class="product-info">
+              <h3>Organic Tomatoes</h3>
+              <p class="price">$4.50 / kg</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="frames/frame_0003_0.50s.png" alt="Fresh Spinach" />
+            </div>
+            <div class="product-info">
+              <h3>Fresh Spinach</h3>
+              <p class="price">$3.00 / bunch</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="frames/frame_0004_0.75s.png" alt="Crunchy Carrots" />
+            </div>
+            <div class="product-info">
+              <h3>Crunchy Carrots</h3>
+              <p class="price">$2.80 / kg</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="frames/frame_0005_1.00s.png" alt="Green Broccoli" />
+            </div>
+            <div class="product-info">
+              <h3>Green Broccoli</h3>
+              <p class="price">$5.20 / kg</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="frames/frame_0006_1.25s.png" alt="Bell Peppers" />
+            </div>
+            <div class="product-info">
+              <h3>Bell Peppers</h3>
+              <p class="price">$6.00 / kg</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Specials -->
+    <section id="seasonal" class="section seasonal">
+      <div class="container seasonal-container">
+        <div class="seasonal-content">
+          <span class="tag">In Season Now</span>
+          <h2>Winter Harvest Collection</h2>
+          <p>
+            Experience the rich flavors of our winter collection. Root
+            vegetables and leafy greens at their peak nutritional value.
+          </p>
+          <a href="#" class="btn btn-primary">Explore Collection</a>
+        </div>
+        <div class="seasonal-image">
+          <!-- Background image managed in CSS or we can use an img tag here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img
+            src="https://placehold.co/600x400/e9f5db/14532d?text=Our+Farm+Story"
+            alt="Our Farm"
+          />
+        </div>
+        <div class="about-content">
+          <h2>Rooted in Community</h2>
+          <div class="divider align-left"></div>
+          <p>
+            GreenHarvest began with a simple mission: to bridge the gap between
+            conscientious consumers and hardworking local farmers.
+          </p>
+          <p>
+            We believe that food should be grown with respect for the earth and
+            delivered with care. Every vegetable you buy supports sustainable
+            agriculture and local livelihoods.
+          </p>
+          <a href="#" class="btn-text"
+            >Read Our Full Story <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>What Our Customers Say</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="review">
+              "The freshness is unmatched. I've never tasted tomatoes this sweet
+              since my grandmother's garden. Truly premium quality."
+            </p>
+            <div class="customer">
+              <h4>Sarah Jenkins</h4>
+              <span>Verified Buyer</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="review">
+              "I love knowing that my weekly grocery run supports local farmers.
+              The delivery is always on time and the packaging is eco-friendly."
+            </p>
+            <div class="customer">
+              <h4>Michael Chen</h4>
+              <span>Culinary Chef</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="review">
+              "GreenHarvest has transformed how my family eats. The seasonal
+              veggies are inspiring me to cook more healthy meals."
+            </p>
+            <div class="customer">
+              <h4>Emma Rodriguez</h4>
+              <span>Health Coach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="section newsletter">
+      <div class="container newsletter-content text-center">
+        <h2>Get Fresh Updates</h2>
+        <p>
+          Subscribe to our newsletter for seasonal updates, exclusive offers,
+          and healthy recipes.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">GreenHarvest<span class="dot">.</span></a>
+          <p>Fresh. Organic. Sustainable.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>123 Farm Road, Green Valley</p>
+          <p>hello@greenharvest.com</p>
+          <p>+1 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 GreenHarvest. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
